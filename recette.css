@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  .hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url("https://framerusercontent.com/images/356kHLL3gQ0h761QkW5tI0bHM.png?width=1920&height=1080");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+  }
+  
+  .content {
+    color: white;
+    text-shadow: 0 0 12px rgba(0,0,0,0.8);
+    max-width: 380px;
+  }
+  
+  h1 {
+    font-size: 90px;
+    font-weight: 900;
+  }
+  
+  h2 {
+    margin-top: 30px;
+    font-size: 40px;
+    font-weight: 800;
+  }
+  
+  ul {
+    margin-top: 30px;
+    list-style: none;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.6;
+  }
+  
